@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book."
+type: software
+title: "Post-Quantum Migration: An Engineer's Playbook: companion code"
+authors:
+  - family-names: Drake
+    given-names: Stefan
+year: 2026
+license: MIT
+preferred-citation:
+  type: book
+  title: "Post-Quantum Migration: An Engineer's Playbook"
+  authors:
+    - family-names: Drake
+      given-names: Stefan
+  year: 2026
+  edition: "2"
